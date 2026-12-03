@@ -1,9 +1,182 @@
 # Keyword changes
 
-What each release of the agent added, removed and changed in its keywords. The reference itself documents v3.0.0-rc75.
+What each release of the agent added, removed and changed in its keywords. The reference itself documents v3.0.0-rc76.
 
 The 20 most recent releases are listed. The whole timeline is in `history.json`, beside this page.
 
+
+## v3.0.0-rc76
+
+
+### Added
+
+- `cluster/cluster.dns_contact`
+- `cluster/cluster.dns_expire`
+- `cluster/cluster.dns_zone`
+- `cluster/listener.dns_addr`
+- `cluster/listener.dns_notify_port`
+- `cluster/listener.dns_port`
+- `cluster/listener.dns_uid`
+- `node/cluster.dns_contact`
+- `node/cluster.dns_expire`
+- `node/cluster.dns_zone`
+- `node/listener.dns_addr`
+- `node/listener.dns_notify_port`
+- `node/listener.dns_port`
+- `node/listener.dns_uid`
+- `svc/container.docker.cap_add`
+- `svc/container.docker.cap_drop`
+- `svc/container.oci.cap_add`
+- `svc/container.oci.cap_drop`
+- `svc/container.podman.cap_add`
+- `svc/container.podman.cap_drop`
+- `svc/task.docker.cap_add`
+- `svc/task.docker.cap_drop`
+- `svc/task.oci.cap_add`
+- `svc/task.oci.cap_drop`
+- `svc/task.podman.cap_add`
+- `svc/task.podman.cap_drop`
+- `vol/task.docker.cap_add`
+- `vol/task.docker.cap_drop`
+- `vol/task.oci.cap_add`
+- `vol/task.oci.cap_drop`
+- `vol/task.podman.cap_add`
+- `vol/task.podman.cap_drop`
+
+### Changed
+
+- `cluster/cluster.dns`
+  - description rewritten
+- `cluster/listener.dns_sock_gid`
+  - default: 953 -> unset
+  - deprecated: unset -> v3.0.0-rc76
+  - description rewritten
+- `cluster/listener.dns_sock_uid`
+  - default: 953 -> unset
+  - deprecated: unset -> v3.0.0-rc76
+  - description rewritten
+- `cluster/listener.tls_secs`
+  - description rewritten
+- `node/cluster.dns`
+  - description rewritten
+- `node/listener.dns_sock_gid`
+  - default: 953 -> unset
+  - deprecated: unset -> v3.0.0-rc76
+  - description rewritten
+- `node/listener.dns_sock_uid`
+  - default: 953 -> unset
+  - deprecated: unset -> v3.0.0-rc76
+  - description rewritten
+- `node/listener.tls_secs`
+  - description rewritten
+- `sec/DEFAULT.alt_names`
+  - description rewritten
+- `svc/container.docker.dns_search`
+  - description rewritten
+- `svc/container.docker.hostname`
+  - description rewritten
+- `svc/container.docker.privileged`
+  - description rewritten
+- `svc/container.docker.run_args`
+  - description rewritten
+- `svc/container.kvm.hostname`
+  - description rewritten
+- `svc/container.kvm.network`
+  - description rewritten
+- `svc/container.lxc.hostname`
+  - description rewritten
+- `svc/container.oci.dns_search`
+  - description rewritten
+- `svc/container.oci.hostname`
+  - description rewritten
+- `svc/container.oci.privileged`
+  - description rewritten
+- `svc/container.oci.run_args`
+  - description rewritten
+- `svc/container.podman.dns_search`
+  - description rewritten
+- `svc/container.podman.hostname`
+  - description rewritten
+- `svc/container.podman.privileged`
+  - description rewritten
+- `svc/container.podman.run_args`
+  - description rewritten
+- `svc/container.vbox.hostname`
+  - description rewritten
+- `svc/ip.cni.dns_name_suffix`
+  - description rewritten
+- `svc/ip.docker.dns_name_suffix`
+  - description rewritten
+- `svc/ip.netns.dns_name_suffix`
+  - description rewritten
+- `svc/task.acme.on`
+  - description rewritten
+- `svc/task.docker.dns_search`
+  - description rewritten
+- `svc/task.docker.hostname`
+  - description rewritten
+- `svc/task.docker.on`
+  - description rewritten
+- `svc/task.docker.privileged`
+  - description rewritten
+- `svc/task.docker.run_args`
+  - description rewritten
+- `svc/task.host.on`
+  - description rewritten
+- `svc/task.oci.dns_search`
+  - description rewritten
+- `svc/task.oci.hostname`
+  - description rewritten
+- `svc/task.oci.on`
+  - description rewritten
+- `svc/task.oci.privileged`
+  - description rewritten
+- `svc/task.oci.run_args`
+  - description rewritten
+- `svc/task.podman.dns_search`
+  - description rewritten
+- `svc/task.podman.hostname`
+  - description rewritten
+- `svc/task.podman.on`
+  - description rewritten
+- `svc/task.podman.privileged`
+  - description rewritten
+- `svc/task.podman.run_args`
+  - description rewritten
+- `usr/DEFAULT.alt_names`
+  - description rewritten
+- `vol/task.docker.dns_search`
+  - description rewritten
+- `vol/task.docker.hostname`
+  - description rewritten
+- `vol/task.docker.on`
+  - description rewritten
+- `vol/task.docker.privileged`
+  - description rewritten
+- `vol/task.docker.run_args`
+  - description rewritten
+- `vol/task.host.on`
+  - description rewritten
+- `vol/task.oci.dns_search`
+  - description rewritten
+- `vol/task.oci.hostname`
+  - description rewritten
+- `vol/task.oci.on`
+  - description rewritten
+- `vol/task.oci.privileged`
+  - description rewritten
+- `vol/task.oci.run_args`
+  - description rewritten
+- `vol/task.podman.dns_search`
+  - description rewritten
+- `vol/task.podman.hostname`
+  - description rewritten
+- `vol/task.podman.on`
+  - description rewritten
+- `vol/task.podman.privileged`
+  - description rewritten
+- `vol/task.podman.run_args`
+  - description rewritten
 
 ## v3.0.0-rc75
 
@@ -8358,7 +8531,3 @@ If `perm` is also not set,
   - description rewritten
 - `vol/volume..perm`
   - description rewritten
-
-## v3.0.0-rc46
-
-No keyword changed.
