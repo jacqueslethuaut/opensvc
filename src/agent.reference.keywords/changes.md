@@ -1,9 +1,919 @@
 # Keyword changes
 
-What each release of the agent added, removed and changed in its keywords. The reference itself documents v3.0.0-rc76.
+What each release of the agent added, removed and changed in its keywords. The reference itself documents v3.0.0-rc78.
 
 The 20 most recent releases are listed. The whole timeline is in `history.json`, beside this page.
 
+
+## v3.0.0-rc78
+
+
+### Added
+
+- `cluster/array.ceph.client_id`
+- `cluster/array.ceph.keyring`
+- `cluster/array.ceph.mon_host`
+- `cluster/pool.rados.array`
+- `node/array.ceph.client_id`
+- `node/array.ceph.keyring`
+- `node/array.ceph.mon_host`
+- `node/pool.rados.array`
+- `svc/disk.rados.array`
+- `usr/DEFAULT.share`
+- `vol/disk.rados.array`
+
+### Changed
+
+- `cluster/array.schedule`
+  - description rewritten
+- `cluster/array.type`
+  - candidates: freenas, hds, hoc, hp3par, pure, symmetrix, truenas, xtremio -> ceph, freenas, hds, hoc, hp3par, pure, symmetrix, truenas, xtremio
+- `cluster/switch.brocade.key`
+  - description rewritten
+- `cluster/switch.brocade.password`
+  - description rewritten
+- `node/array.schedule`
+  - description rewritten
+- `node/array.type`
+  - candidates: freenas, hds, hoc, hp3par, pure, symmetrix, truenas, xtremio -> ceph, freenas, hds, hoc, hp3par, pure, symmetrix, truenas, xtremio
+- `node/switch.brocade.key`
+  - description rewritten
+- `node/switch.brocade.password`
+  - description rewritten
+- `node/switch.schedule`
+  - description rewritten
+- `sec/DEFAULT.email`
+  - description rewritten
+- `svc/DEFAULT.restore_from`
+  - description rewritten
+- `svc/app.forking.tags`
+  - description rewritten
+- `svc/app.simple.tags`
+  - description rewritten
+- `svc/container.docker.registry`
+  - description rewritten
+- `svc/container.docker.scsireserv`
+  - description rewritten
+- `svc/container.docker.tags`
+  - description rewritten
+- `svc/container.kvm.network`
+  - description rewritten
+- `svc/container.kvm.scsireserv`
+  - description rewritten
+- `svc/container.kvm.tags`
+  - description rewritten
+- `svc/container.lxc.scsireserv`
+  - description rewritten
+- `svc/container.lxc.tags`
+  - description rewritten
+- `svc/container.oci.registry`
+  - description rewritten
+- `svc/container.oci.scsireserv`
+  - description rewritten
+- `svc/container.oci.tags`
+  - description rewritten
+- `svc/container.podman.registry`
+  - description rewritten
+- `svc/container.podman.scsireserv`
+  - description rewritten
+- `svc/container.podman.tags`
+  - description rewritten
+- `svc/container.vbox.scsireserv`
+  - description rewritten
+- `svc/container.vbox.tags`
+  - description rewritten
+- `svc/disk.crypt.scsireserv`
+  - description rewritten
+- `svc/disk.crypt.tags`
+  - description rewritten
+- `svc/disk.disk.scsireserv`
+  - description rewritten
+- `svc/disk.disk.tags`
+  - description rewritten
+- `svc/disk.drbd.network`
+  - description rewritten
+- `svc/disk.drbd.scsireserv`
+  - description rewritten
+- `svc/disk.drbd.tags`
+  - description rewritten
+- `svc/disk.hp3par.scsireserv`
+  - description rewritten
+- `svc/disk.hp3par.tags`
+  - description rewritten
+- `svc/disk.loop.scsireserv`
+  - description rewritten
+- `svc/disk.loop.tags`
+  - description rewritten
+- `svc/disk.lv.scsireserv`
+  - description rewritten
+- `svc/disk.lv.tags`
+  - description rewritten
+- `svc/disk.lvm.scsireserv`
+  - description rewritten
+- `svc/disk.lvm.tags`
+  - description rewritten
+- `svc/disk.md.scsireserv`
+  - description rewritten
+- `svc/disk.md.tags`
+  - description rewritten
+- `svc/disk.rados.scsireserv`
+  - description rewritten
+- `svc/disk.rados.tags`
+  - description rewritten
+- `svc/disk.raw.scsireserv`
+  - description rewritten
+- `svc/disk.raw.tags`
+  - description rewritten
+- `svc/disk.sgcp_nfs_cg.tags`
+  - description rewritten
+- `svc/disk.vg.scsireserv`
+  - description rewritten
+- `svc/disk.vg.tags`
+  - description rewritten
+- `svc/disk.xp8.tags`
+  - description rewritten
+- `svc/disk.zpool.scsireserv`
+  - description rewritten
+- `svc/disk.zpool.tags`
+  - description rewritten
+- `svc/disk.zvol.scsireserv`
+  - description rewritten
+- `svc/disk.zvol.tags`
+  - description rewritten
+- `svc/fs.9pfs.install`
+  - description rewritten
+- `svc/fs.9pfs.scsireserv`
+  - description rewritten
+- `svc/fs.9pfs.tags`
+  - description rewritten
+- `svc/fs.afs.install`
+  - description rewritten
+- `svc/fs.afs.scsireserv`
+  - description rewritten
+- `svc/fs.afs.tags`
+  - description rewritten
+- `svc/fs.bfs.install`
+  - description rewritten
+- `svc/fs.bfs.scsireserv`
+  - description rewritten
+- `svc/fs.bfs.tags`
+  - description rewritten
+- `svc/fs.bind.install`
+  - description rewritten
+- `svc/fs.bind.scsireserv`
+  - description rewritten
+- `svc/fs.bind.tags`
+  - description rewritten
+- `svc/fs.btrfs.install`
+  - description rewritten
+- `svc/fs.btrfs.scsireserv`
+  - description rewritten
+- `svc/fs.btrfs.tags`
+  - description rewritten
+- `svc/fs.cephfs.install`
+  - description rewritten
+- `svc/fs.cephfs.scsireserv`
+  - description rewritten
+- `svc/fs.cephfs.tags`
+  - description rewritten
+- `svc/fs.cifs.install`
+  - description rewritten
+- `svc/fs.cifs.scsireserv`
+  - description rewritten
+- `svc/fs.cifs.tags`
+  - description rewritten
+- `svc/fs.directory.install`
+  - description rewritten
+- `svc/fs.directory.tags`
+  - description rewritten
+- `svc/fs.ext2.install`
+  - description rewritten
+- `svc/fs.ext2.scsireserv`
+  - description rewritten
+- `svc/fs.ext2.tags`
+  - description rewritten
+- `svc/fs.ext3.install`
+  - description rewritten
+- `svc/fs.ext3.scsireserv`
+  - description rewritten
+- `svc/fs.ext3.tags`
+  - description rewritten
+- `svc/fs.ext4.install`
+  - description rewritten
+- `svc/fs.ext4.scsireserv`
+  - description rewritten
+- `svc/fs.ext4.tags`
+  - description rewritten
+- `svc/fs.f2fs.install`
+  - description rewritten
+- `svc/fs.f2fs.scsireserv`
+  - description rewritten
+- `svc/fs.f2fs.tags`
+  - description rewritten
+- `svc/fs.flag.tags`
+  - description rewritten
+- `svc/fs.gfs.install`
+  - description rewritten
+- `svc/fs.gfs.scsireserv`
+  - description rewritten
+- `svc/fs.gfs.tags`
+  - description rewritten
+- `svc/fs.gfs2.install`
+  - description rewritten
+- `svc/fs.gfs2.scsireserv`
+  - description rewritten
+- `svc/fs.gfs2.tags`
+  - description rewritten
+- `svc/fs.glusterfs.install`
+  - description rewritten
+- `svc/fs.glusterfs.scsireserv`
+  - description rewritten
+- `svc/fs.glusterfs.tags`
+  - description rewritten
+- `svc/fs.gpfs.install`
+  - description rewritten
+- `svc/fs.gpfs.scsireserv`
+  - description rewritten
+- `svc/fs.gpfs.tags`
+  - description rewritten
+- `svc/fs.hfs.install`
+  - description rewritten
+- `svc/fs.hfs.scsireserv`
+  - description rewritten
+- `svc/fs.hfs.tags`
+  - description rewritten
+- `svc/fs.hfsplus.install`
+  - description rewritten
+- `svc/fs.hfsplus.scsireserv`
+  - description rewritten
+- `svc/fs.hfsplus.tags`
+  - description rewritten
+- `svc/fs.hpfs.install`
+  - description rewritten
+- `svc/fs.hpfs.scsireserv`
+  - description rewritten
+- `svc/fs.hpfs.tags`
+  - description rewritten
+- `svc/fs.jffs.install`
+  - description rewritten
+- `svc/fs.jffs.scsireserv`
+  - description rewritten
+- `svc/fs.jffs.tags`
+  - description rewritten
+- `svc/fs.jffs2.install`
+  - description rewritten
+- `svc/fs.jffs2.scsireserv`
+  - description rewritten
+- `svc/fs.jffs2.tags`
+  - description rewritten
+- `svc/fs.jfs.install`
+  - description rewritten
+- `svc/fs.jfs.scsireserv`
+  - description rewritten
+- `svc/fs.jfs.tags`
+  - description rewritten
+- `svc/fs.jfs2.install`
+  - description rewritten
+- `svc/fs.jfs2.scsireserv`
+  - description rewritten
+- `svc/fs.jfs2.tags`
+  - description rewritten
+- `svc/fs.lofs.install`
+  - description rewritten
+- `svc/fs.lofs.scsireserv`
+  - description rewritten
+- `svc/fs.lofs.tags`
+  - description rewritten
+- `svc/fs.logfs.install`
+  - description rewritten
+- `svc/fs.logfs.scsireserv`
+  - description rewritten
+- `svc/fs.logfs.tags`
+  - description rewritten
+- `svc/fs.minix.install`
+  - description rewritten
+- `svc/fs.minix.scsireserv`
+  - description rewritten
+- `svc/fs.minix.tags`
+  - description rewritten
+- `svc/fs.msdos.install`
+  - description rewritten
+- `svc/fs.msdos.scsireserv`
+  - description rewritten
+- `svc/fs.msdos.tags`
+  - description rewritten
+- `svc/fs.ncpfs.install`
+  - description rewritten
+- `svc/fs.ncpfs.scsireserv`
+  - description rewritten
+- `svc/fs.ncpfs.tags`
+  - description rewritten
+- `svc/fs.nfs.install`
+  - description rewritten
+- `svc/fs.nfs.scsireserv`
+  - description rewritten
+- `svc/fs.nfs.tags`
+  - description rewritten
+- `svc/fs.nfs4.install`
+  - description rewritten
+- `svc/fs.nfs4.scsireserv`
+  - description rewritten
+- `svc/fs.nfs4.tags`
+  - description rewritten
+- `svc/fs.nilfs.install`
+  - description rewritten
+- `svc/fs.nilfs.scsireserv`
+  - description rewritten
+- `svc/fs.nilfs.tags`
+  - description rewritten
+- `svc/fs.none.install`
+  - description rewritten
+- `svc/fs.none.scsireserv`
+  - description rewritten
+- `svc/fs.none.tags`
+  - description rewritten
+- `svc/fs.ntfs.install`
+  - description rewritten
+- `svc/fs.ntfs.scsireserv`
+  - description rewritten
+- `svc/fs.ntfs.tags`
+  - description rewritten
+- `svc/fs.ocfs.install`
+  - description rewritten
+- `svc/fs.ocfs.scsireserv`
+  - description rewritten
+- `svc/fs.ocfs.tags`
+  - description rewritten
+- `svc/fs.ocfs2.install`
+  - description rewritten
+- `svc/fs.ocfs2.scsireserv`
+  - description rewritten
+- `svc/fs.ocfs2.tags`
+  - description rewritten
+- `svc/fs.qnx4.install`
+  - description rewritten
+- `svc/fs.qnx4.scsireserv`
+  - description rewritten
+- `svc/fs.qnx4.tags`
+  - description rewritten
+- `svc/fs.reiserfs.install`
+  - description rewritten
+- `svc/fs.reiserfs.scsireserv`
+  - description rewritten
+- `svc/fs.reiserfs.tags`
+  - description rewritten
+- `svc/fs.reiserfs4.install`
+  - description rewritten
+- `svc/fs.reiserfs4.scsireserv`
+  - description rewritten
+- `svc/fs.reiserfs4.tags`
+  - description rewritten
+- `svc/fs.rpc_pipefs.install`
+  - description rewritten
+- `svc/fs.rpc_pipefs.scsireserv`
+  - description rewritten
+- `svc/fs.rpc_pipefs.tags`
+  - description rewritten
+- `svc/fs.sgcp_nfs.install`
+  - description rewritten
+- `svc/fs.sgcp_nfs.tags`
+  - description rewritten
+- `svc/fs.smbfs.install`
+  - description rewritten
+- `svc/fs.smbfs.scsireserv`
+  - description rewritten
+- `svc/fs.smbfs.tags`
+  - description rewritten
+- `svc/fs.tmpfs.install`
+  - description rewritten
+- `svc/fs.tmpfs.scsireserv`
+  - description rewritten
+- `svc/fs.tmpfs.tags`
+  - description rewritten
+- `svc/fs.tux3.install`
+  - description rewritten
+- `svc/fs.tux3.scsireserv`
+  - description rewritten
+- `svc/fs.tux3.tags`
+  - description rewritten
+- `svc/fs.ufs.install`
+  - description rewritten
+- `svc/fs.ufs.scsireserv`
+  - description rewritten
+- `svc/fs.ufs.tags`
+  - description rewritten
+- `svc/fs.ufs2.install`
+  - description rewritten
+- `svc/fs.ufs2.scsireserv`
+  - description rewritten
+- `svc/fs.ufs2.tags`
+  - description rewritten
+- `svc/fs.umsdos.install`
+  - description rewritten
+- `svc/fs.umsdos.scsireserv`
+  - description rewritten
+- `svc/fs.umsdos.tags`
+  - description rewritten
+- `svc/fs.vfat.install`
+  - description rewritten
+- `svc/fs.vfat.scsireserv`
+  - description rewritten
+- `svc/fs.vfat.tags`
+  - description rewritten
+- `svc/fs.vxfs.install`
+  - description rewritten
+- `svc/fs.vxfs.scsireserv`
+  - description rewritten
+- `svc/fs.vxfs.tags`
+  - description rewritten
+- `svc/fs.xfs.install`
+  - description rewritten
+- `svc/fs.xfs.scsireserv`
+  - description rewritten
+- `svc/fs.xfs.tags`
+  - description rewritten
+- `svc/fs.xia.install`
+  - description rewritten
+- `svc/fs.xia.scsireserv`
+  - description rewritten
+- `svc/fs.xia.tags`
+  - description rewritten
+- `svc/fs.zfs.install`
+  - description rewritten
+- `svc/fs.zfs.tags`
+  - description rewritten
+- `svc/ip.cni.network`
+  - description rewritten
+- `svc/ip.cni.tags`
+  - description rewritten
+- `svc/ip.docker.network`
+  - description rewritten
+- `svc/ip.docker.tags`
+  - description rewritten
+- `svc/ip.host.netmask`
+  - description rewritten
+- `svc/ip.host.network`
+  - description rewritten
+- `svc/ip.host.tags`
+  - description rewritten
+- `svc/ip.netns.network`
+  - description rewritten
+- `svc/ip.netns.tags`
+  - description rewritten
+- `svc/ip.route.tags`
+  - description rewritten
+- `svc/ip.rule.tags`
+  - description rewritten
+- `svc/ip.sgcp_dnsalias.tags`
+  - description rewritten
+- `svc/share.nfs.tags`
+  - description rewritten
+- `svc/sync.btrfs.tags`
+  - description rewritten
+- `svc/sync.btrfssnap.tags`
+  - description rewritten
+- `svc/sync.rsync.tags`
+  - description rewritten
+- `svc/sync.store.store`
+  - description rewritten
+- `svc/sync.store.tags`
+  - description rewritten
+- `svc/sync.symsnapvx.tags`
+  - description rewritten
+- `svc/sync.symsrdfs.tags`
+  - description rewritten
+- `svc/sync.zfs.tags`
+  - description rewritten
+- `svc/sync.zfssnap.tags`
+  - description rewritten
+- `svc/task.acme.tags`
+  - description rewritten
+- `svc/task.docker.registry`
+  - description rewritten
+- `svc/task.docker.tags`
+  - description rewritten
+- `svc/task.host.tags`
+  - description rewritten
+- `svc/task.oci.registry`
+  - description rewritten
+- `svc/task.oci.tags`
+  - description rewritten
+- `svc/task.podman.registry`
+  - description rewritten
+- `svc/task.podman.tags`
+  - description rewritten
+- `svc/volume..install`
+  - description rewritten
+- `svc/volume..nodes`
+  - default: {.nodes} -> unset
+- `svc/volume..tags`
+  - description rewritten
+- `usr/DEFAULT.email`
+  - description rewritten
+- `vol/DEFAULT.restore_from`
+  - description rewritten
+- `vol/disk.crypt.scsireserv`
+  - description rewritten
+- `vol/disk.crypt.tags`
+  - description rewritten
+- `vol/disk.disk.scsireserv`
+  - description rewritten
+- `vol/disk.disk.tags`
+  - description rewritten
+- `vol/disk.drbd.network`
+  - description rewritten
+- `vol/disk.drbd.scsireserv`
+  - description rewritten
+- `vol/disk.drbd.tags`
+  - description rewritten
+- `vol/disk.hp3par.scsireserv`
+  - description rewritten
+- `vol/disk.hp3par.tags`
+  - description rewritten
+- `vol/disk.loop.scsireserv`
+  - description rewritten
+- `vol/disk.loop.tags`
+  - description rewritten
+- `vol/disk.lv.scsireserv`
+  - description rewritten
+- `vol/disk.lv.tags`
+  - description rewritten
+- `vol/disk.lvm.scsireserv`
+  - description rewritten
+- `vol/disk.lvm.tags`
+  - description rewritten
+- `vol/disk.md.scsireserv`
+  - description rewritten
+- `vol/disk.md.tags`
+  - description rewritten
+- `vol/disk.rados.scsireserv`
+  - description rewritten
+- `vol/disk.rados.tags`
+  - description rewritten
+- `vol/disk.raw.scsireserv`
+  - description rewritten
+- `vol/disk.raw.tags`
+  - description rewritten
+- `vol/disk.sgcp_nfs_cg.tags`
+  - description rewritten
+- `vol/disk.vg.scsireserv`
+  - description rewritten
+- `vol/disk.vg.tags`
+  - description rewritten
+- `vol/disk.xp8.tags`
+  - description rewritten
+- `vol/disk.zpool.scsireserv`
+  - description rewritten
+- `vol/disk.zpool.tags`
+  - description rewritten
+- `vol/disk.zvol.scsireserv`
+  - description rewritten
+- `vol/disk.zvol.tags`
+  - description rewritten
+- `vol/fs.9pfs.install`
+  - description rewritten
+- `vol/fs.9pfs.scsireserv`
+  - description rewritten
+- `vol/fs.9pfs.tags`
+  - description rewritten
+- `vol/fs.afs.install`
+  - description rewritten
+- `vol/fs.afs.scsireserv`
+  - description rewritten
+- `vol/fs.afs.tags`
+  - description rewritten
+- `vol/fs.bfs.install`
+  - description rewritten
+- `vol/fs.bfs.scsireserv`
+  - description rewritten
+- `vol/fs.bfs.tags`
+  - description rewritten
+- `vol/fs.bind.install`
+  - description rewritten
+- `vol/fs.bind.scsireserv`
+  - description rewritten
+- `vol/fs.bind.tags`
+  - description rewritten
+- `vol/fs.btrfs.install`
+  - description rewritten
+- `vol/fs.btrfs.scsireserv`
+  - description rewritten
+- `vol/fs.btrfs.tags`
+  - description rewritten
+- `vol/fs.cephfs.install`
+  - description rewritten
+- `vol/fs.cephfs.scsireserv`
+  - description rewritten
+- `vol/fs.cephfs.tags`
+  - description rewritten
+- `vol/fs.cifs.install`
+  - description rewritten
+- `vol/fs.cifs.scsireserv`
+  - description rewritten
+- `vol/fs.cifs.tags`
+  - description rewritten
+- `vol/fs.directory.install`
+  - description rewritten
+- `vol/fs.directory.tags`
+  - description rewritten
+- `vol/fs.ext2.install`
+  - description rewritten
+- `vol/fs.ext2.scsireserv`
+  - description rewritten
+- `vol/fs.ext2.tags`
+  - description rewritten
+- `vol/fs.ext3.install`
+  - description rewritten
+- `vol/fs.ext3.scsireserv`
+  - description rewritten
+- `vol/fs.ext3.tags`
+  - description rewritten
+- `vol/fs.ext4.install`
+  - description rewritten
+- `vol/fs.ext4.scsireserv`
+  - description rewritten
+- `vol/fs.ext4.tags`
+  - description rewritten
+- `vol/fs.f2fs.install`
+  - description rewritten
+- `vol/fs.f2fs.scsireserv`
+  - description rewritten
+- `vol/fs.f2fs.tags`
+  - description rewritten
+- `vol/fs.flag.tags`
+  - description rewritten
+- `vol/fs.gfs.install`
+  - description rewritten
+- `vol/fs.gfs.scsireserv`
+  - description rewritten
+- `vol/fs.gfs.tags`
+  - description rewritten
+- `vol/fs.gfs2.install`
+  - description rewritten
+- `vol/fs.gfs2.scsireserv`
+  - description rewritten
+- `vol/fs.gfs2.tags`
+  - description rewritten
+- `vol/fs.glusterfs.install`
+  - description rewritten
+- `vol/fs.glusterfs.scsireserv`
+  - description rewritten
+- `vol/fs.glusterfs.tags`
+  - description rewritten
+- `vol/fs.gpfs.install`
+  - description rewritten
+- `vol/fs.gpfs.scsireserv`
+  - description rewritten
+- `vol/fs.gpfs.tags`
+  - description rewritten
+- `vol/fs.hfs.install`
+  - description rewritten
+- `vol/fs.hfs.scsireserv`
+  - description rewritten
+- `vol/fs.hfs.tags`
+  - description rewritten
+- `vol/fs.hfsplus.install`
+  - description rewritten
+- `vol/fs.hfsplus.scsireserv`
+  - description rewritten
+- `vol/fs.hfsplus.tags`
+  - description rewritten
+- `vol/fs.hpfs.install`
+  - description rewritten
+- `vol/fs.hpfs.scsireserv`
+  - description rewritten
+- `vol/fs.hpfs.tags`
+  - description rewritten
+- `vol/fs.jffs.install`
+  - description rewritten
+- `vol/fs.jffs.scsireserv`
+  - description rewritten
+- `vol/fs.jffs.tags`
+  - description rewritten
+- `vol/fs.jffs2.install`
+  - description rewritten
+- `vol/fs.jffs2.scsireserv`
+  - description rewritten
+- `vol/fs.jffs2.tags`
+  - description rewritten
+- `vol/fs.jfs.install`
+  - description rewritten
+- `vol/fs.jfs.scsireserv`
+  - description rewritten
+- `vol/fs.jfs.tags`
+  - description rewritten
+- `vol/fs.jfs2.install`
+  - description rewritten
+- `vol/fs.jfs2.scsireserv`
+  - description rewritten
+- `vol/fs.jfs2.tags`
+  - description rewritten
+- `vol/fs.lofs.install`
+  - description rewritten
+- `vol/fs.lofs.scsireserv`
+  - description rewritten
+- `vol/fs.lofs.tags`
+  - description rewritten
+- `vol/fs.logfs.install`
+  - description rewritten
+- `vol/fs.logfs.scsireserv`
+  - description rewritten
+- `vol/fs.logfs.tags`
+  - description rewritten
+- `vol/fs.minix.install`
+  - description rewritten
+- `vol/fs.minix.scsireserv`
+  - description rewritten
+- `vol/fs.minix.tags`
+  - description rewritten
+- `vol/fs.msdos.install`
+  - description rewritten
+- `vol/fs.msdos.scsireserv`
+  - description rewritten
+- `vol/fs.msdos.tags`
+  - description rewritten
+- `vol/fs.ncpfs.install`
+  - description rewritten
+- `vol/fs.ncpfs.scsireserv`
+  - description rewritten
+- `vol/fs.ncpfs.tags`
+  - description rewritten
+- `vol/fs.nfs.install`
+  - description rewritten
+- `vol/fs.nfs.scsireserv`
+  - description rewritten
+- `vol/fs.nfs.tags`
+  - description rewritten
+- `vol/fs.nfs4.install`
+  - description rewritten
+- `vol/fs.nfs4.scsireserv`
+  - description rewritten
+- `vol/fs.nfs4.tags`
+  - description rewritten
+- `vol/fs.nilfs.install`
+  - description rewritten
+- `vol/fs.nilfs.scsireserv`
+  - description rewritten
+- `vol/fs.nilfs.tags`
+  - description rewritten
+- `vol/fs.none.install`
+  - description rewritten
+- `vol/fs.none.scsireserv`
+  - description rewritten
+- `vol/fs.none.tags`
+  - description rewritten
+- `vol/fs.ntfs.install`
+  - description rewritten
+- `vol/fs.ntfs.scsireserv`
+  - description rewritten
+- `vol/fs.ntfs.tags`
+  - description rewritten
+- `vol/fs.ocfs.install`
+  - description rewritten
+- `vol/fs.ocfs.scsireserv`
+  - description rewritten
+- `vol/fs.ocfs.tags`
+  - description rewritten
+- `vol/fs.ocfs2.install`
+  - description rewritten
+- `vol/fs.ocfs2.scsireserv`
+  - description rewritten
+- `vol/fs.ocfs2.tags`
+  - description rewritten
+- `vol/fs.qnx4.install`
+  - description rewritten
+- `vol/fs.qnx4.scsireserv`
+  - description rewritten
+- `vol/fs.qnx4.tags`
+  - description rewritten
+- `vol/fs.reiserfs.install`
+  - description rewritten
+- `vol/fs.reiserfs.scsireserv`
+  - description rewritten
+- `vol/fs.reiserfs.tags`
+  - description rewritten
+- `vol/fs.reiserfs4.install`
+  - description rewritten
+- `vol/fs.reiserfs4.scsireserv`
+  - description rewritten
+- `vol/fs.reiserfs4.tags`
+  - description rewritten
+- `vol/fs.rpc_pipefs.install`
+  - description rewritten
+- `vol/fs.rpc_pipefs.scsireserv`
+  - description rewritten
+- `vol/fs.rpc_pipefs.tags`
+  - description rewritten
+- `vol/fs.sgcp_nfs.install`
+  - description rewritten
+- `vol/fs.sgcp_nfs.tags`
+  - description rewritten
+- `vol/fs.smbfs.install`
+  - description rewritten
+- `vol/fs.smbfs.scsireserv`
+  - description rewritten
+- `vol/fs.smbfs.tags`
+  - description rewritten
+- `vol/fs.tmpfs.install`
+  - description rewritten
+- `vol/fs.tmpfs.scsireserv`
+  - description rewritten
+- `vol/fs.tmpfs.tags`
+  - description rewritten
+- `vol/fs.tux3.install`
+  - description rewritten
+- `vol/fs.tux3.scsireserv`
+  - description rewritten
+- `vol/fs.tux3.tags`
+  - description rewritten
+- `vol/fs.ufs.install`
+  - description rewritten
+- `vol/fs.ufs.scsireserv`
+  - description rewritten
+- `vol/fs.ufs.tags`
+  - description rewritten
+- `vol/fs.ufs2.install`
+  - description rewritten
+- `vol/fs.ufs2.scsireserv`
+  - description rewritten
+- `vol/fs.ufs2.tags`
+  - description rewritten
+- `vol/fs.umsdos.install`
+  - description rewritten
+- `vol/fs.umsdos.scsireserv`
+  - description rewritten
+- `vol/fs.umsdos.tags`
+  - description rewritten
+- `vol/fs.vfat.install`
+  - description rewritten
+- `vol/fs.vfat.scsireserv`
+  - description rewritten
+- `vol/fs.vfat.tags`
+  - description rewritten
+- `vol/fs.vxfs.install`
+  - description rewritten
+- `vol/fs.vxfs.scsireserv`
+  - description rewritten
+- `vol/fs.vxfs.tags`
+  - description rewritten
+- `vol/fs.xfs.install`
+  - description rewritten
+- `vol/fs.xfs.scsireserv`
+  - description rewritten
+- `vol/fs.xfs.tags`
+  - description rewritten
+- `vol/fs.xia.install`
+  - description rewritten
+- `vol/fs.xia.scsireserv`
+  - description rewritten
+- `vol/fs.xia.tags`
+  - description rewritten
+- `vol/fs.zfs.install`
+  - description rewritten
+- `vol/fs.zfs.tags`
+  - description rewritten
+- `vol/ip.sgcp_dnsalias.tags`
+  - description rewritten
+- `vol/share.nfs.tags`
+  - description rewritten
+- `vol/sync.btrfs.tags`
+  - description rewritten
+- `vol/sync.btrfssnap.tags`
+  - description rewritten
+- `vol/sync.rsync.tags`
+  - description rewritten
+- `vol/sync.store.store`
+  - description rewritten
+- `vol/sync.store.tags`
+  - description rewritten
+- `vol/sync.symsnapvx.tags`
+  - description rewritten
+- `vol/sync.symsrdfs.tags`
+  - description rewritten
+- `vol/sync.zfs.tags`
+  - description rewritten
+- `vol/sync.zfssnap.tags`
+  - description rewritten
+- `vol/task.docker.registry`
+  - description rewritten
+- `vol/task.docker.tags`
+  - description rewritten
+- `vol/task.host.tags`
+  - description rewritten
+- `vol/task.oci.registry`
+  - description rewritten
+- `vol/task.oci.tags`
+  - description rewritten
+- `vol/task.podman.registry`
+  - description rewritten
+- `vol/task.podman.tags`
+  - description rewritten
+- `vol/volume..install`
+  - description rewritten
+- `vol/volume..nodes`
+  - default: {.nodes} -> unset
+- `vol/volume..tags`
+  - description rewritten
 
 ## v3.0.0-rc76
 
@@ -7655,879 +8565,4 @@ If `perm` is also not set,
 - `vol/task.podman.volume_mounts`
   - description rewritten
 - `vol/volume..install`
-  - description rewritten
-
-## v3.0.0-rc48
-
-
-### Added
-
-- `cluster/network.lan.dev`
-- `cluster/network.lan.gateway`
-- `cluster/network.lan.network`
-- `cluster/network.lan.ranges`
-- `cluster/node.allow_envs`
-- `cluster/pool.drbd.network`
-- `node/network.lan.dev`
-- `node/network.lan.gateway`
-- `node/network.lan.network`
-- `node/network.lan.ranges`
-- `node/node.allow_envs`
-- `node/pool.drbd.network`
-- `svc/fs.btrfs.label`
-- `svc/fs.btrfs.subvol`
-- `svc/ip.docker.addr`
-- `svc/ip.host.addr`
-- `svc/ip.netns.addr`
-- `svc/sync.btrfs.blocking_post_provision`
-- `svc/sync.btrfs.blocking_post_unprovision`
-- `svc/sync.btrfs.blocking_pre_provision`
-- `svc/sync.btrfs.blocking_pre_unprovision`
-- `svc/sync.btrfs.disable`
-- `svc/sync.btrfs.dst`
-- `svc/sync.btrfs.encap`
-- `svc/sync.btrfs.max_delay`
-- `svc/sync.btrfs.max_lag_age`
-- `svc/sync.btrfs.monitor`
-- `svc/sync.btrfs.optional`
-- `svc/sync.btrfs.post_provision`
-- `svc/sync.btrfs.post_unprovision`
-- `svc/sync.btrfs.pre_provision`
-- `svc/sync.btrfs.pre_unprovision`
-- `svc/sync.btrfs.provision`
-- `svc/sync.btrfs.provision_requires`
-- `svc/sync.btrfs.recursive`
-- `svc/sync.btrfs.schedule`
-- `svc/sync.btrfs.shared`
-- `svc/sync.btrfs.src`
-- `svc/sync.btrfs.standby`
-- `svc/sync.btrfs.subset`
-- `svc/sync.btrfs.tags`
-- `svc/sync.btrfs.target`
-- `svc/sync.btrfs.timeout`
-- `svc/sync.btrfs.unprovision`
-- `svc/sync.btrfs.unprovision_requires`
-- `svc/sync.btrfs.update_requires`
-- `svc/sync.btrfssnap.blocking_post_provision`
-- `svc/sync.btrfssnap.blocking_post_unprovision`
-- `svc/sync.btrfssnap.blocking_pre_provision`
-- `svc/sync.btrfssnap.blocking_pre_unprovision`
-- `svc/sync.btrfssnap.disable`
-- `svc/sync.btrfssnap.encap`
-- `svc/sync.btrfssnap.keep`
-- `svc/sync.btrfssnap.max_delay`
-- `svc/sync.btrfssnap.monitor`
-- `svc/sync.btrfssnap.name`
-- `svc/sync.btrfssnap.optional`
-- `svc/sync.btrfssnap.post_provision`
-- `svc/sync.btrfssnap.post_unprovision`
-- `svc/sync.btrfssnap.pre_provision`
-- `svc/sync.btrfssnap.pre_unprovision`
-- `svc/sync.btrfssnap.provision`
-- `svc/sync.btrfssnap.provision_requires`
-- `svc/sync.btrfssnap.recursive`
-- `svc/sync.btrfssnap.schedule`
-- `svc/sync.btrfssnap.shared`
-- `svc/sync.btrfssnap.standby`
-- `svc/sync.btrfssnap.subset`
-- `svc/sync.btrfssnap.subvol`
-- `svc/sync.btrfssnap.tags`
-- `svc/sync.btrfssnap.unprovision`
-- `svc/sync.btrfssnap.unprovision_requires`
-- `svc/sync.btrfssnap.update_requires`
-- `svc/task.acme.install`
-- `svc/task.acme.on`
-- `svc/task.acme.pace`
-- `svc/task.docker.install`
-- `svc/task.docker.on`
-- `svc/task.docker.pace`
-- `svc/task.host.container`
-- `svc/task.host.install`
-- `svc/task.host.on`
-- `svc/task.host.pace`
-- `svc/task.oci.install`
-- `svc/task.oci.on`
-- `svc/task.oci.pace`
-- `svc/task.podman.install`
-- `svc/task.podman.on`
-- `svc/task.podman.pace`
-- `vol/fs.btrfs.label`
-- `vol/fs.btrfs.subvol`
-- `vol/sync.btrfs.blocking_post_provision`
-- `vol/sync.btrfs.blocking_post_unprovision`
-- `vol/sync.btrfs.blocking_pre_provision`
-- `vol/sync.btrfs.blocking_pre_unprovision`
-- `vol/sync.btrfs.disable`
-- `vol/sync.btrfs.dst`
-- `vol/sync.btrfs.encap`
-- `vol/sync.btrfs.max_delay`
-- `vol/sync.btrfs.max_lag_age`
-- `vol/sync.btrfs.monitor`
-- `vol/sync.btrfs.optional`
-- `vol/sync.btrfs.post_provision`
-- `vol/sync.btrfs.post_unprovision`
-- `vol/sync.btrfs.pre_provision`
-- `vol/sync.btrfs.pre_unprovision`
-- `vol/sync.btrfs.provision`
-- `vol/sync.btrfs.provision_requires`
-- `vol/sync.btrfs.recursive`
-- `vol/sync.btrfs.schedule`
-- `vol/sync.btrfs.shared`
-- `vol/sync.btrfs.src`
-- `vol/sync.btrfs.standby`
-- `vol/sync.btrfs.subset`
-- `vol/sync.btrfs.tags`
-- `vol/sync.btrfs.target`
-- `vol/sync.btrfs.timeout`
-- `vol/sync.btrfs.unprovision`
-- `vol/sync.btrfs.unprovision_requires`
-- `vol/sync.btrfs.update_requires`
-- `vol/sync.btrfssnap.blocking_post_provision`
-- `vol/sync.btrfssnap.blocking_post_unprovision`
-- `vol/sync.btrfssnap.blocking_pre_provision`
-- `vol/sync.btrfssnap.blocking_pre_unprovision`
-- `vol/sync.btrfssnap.disable`
-- `vol/sync.btrfssnap.encap`
-- `vol/sync.btrfssnap.keep`
-- `vol/sync.btrfssnap.max_delay`
-- `vol/sync.btrfssnap.monitor`
-- `vol/sync.btrfssnap.name`
-- `vol/sync.btrfssnap.optional`
-- `vol/sync.btrfssnap.post_provision`
-- `vol/sync.btrfssnap.post_unprovision`
-- `vol/sync.btrfssnap.pre_provision`
-- `vol/sync.btrfssnap.pre_unprovision`
-- `vol/sync.btrfssnap.provision`
-- `vol/sync.btrfssnap.provision_requires`
-- `vol/sync.btrfssnap.recursive`
-- `vol/sync.btrfssnap.schedule`
-- `vol/sync.btrfssnap.shared`
-- `vol/sync.btrfssnap.standby`
-- `vol/sync.btrfssnap.subset`
-- `vol/sync.btrfssnap.subvol`
-- `vol/sync.btrfssnap.tags`
-- `vol/sync.btrfssnap.unprovision`
-- `vol/sync.btrfssnap.unprovision_requires`
-- `vol/sync.btrfssnap.update_requires`
-- `vol/task.docker.install`
-- `vol/task.docker.on`
-- `vol/task.docker.pace`
-- `vol/task.host.container`
-- `vol/task.host.install`
-- `vol/task.host.on`
-- `vol/task.host.pace`
-- `vol/task.oci.install`
-- `vol/task.oci.on`
-- `vol/task.oci.pace`
-- `vol/task.podman.install`
-- `vol/task.podman.on`
-- `vol/task.podman.pace`
-
-### Changed
-
-- `cfg/DEFAULT.env`
-  - description rewritten
-- `cluster/arbitrator.uri`
-  - description rewritten
-- `cluster/collector.url`
-  - description rewritten
-- `cluster/network.type`
-  - candidates: bridge, routed_bridge -> bridge, lan, routed_bridge
-  - description rewritten
-- `cluster/node.collector`
-  - description rewritten
-- `cluster/node.env`
-  - description rewritten
-- `node/arbitrator.uri`
-  - description rewritten
-- `node/collector.url`
-  - description rewritten
-- `node/network.type`
-  - candidates: bridge, routed_bridge -> bridge, lan, routed_bridge
-  - description rewritten
-- `node/node.collector`
-  - description rewritten
-- `node/node.env`
-  - description rewritten
-- `sec/DEFAULT.env`
-  - description rewritten
-- `sec/acme.directory`
-  - description rewritten
-- `svc/DEFAULT.env`
-  - description rewritten
-- `svc/disk.crypt.dev`
-  - description rewritten
-- `svc/disk.drbd.network`
-  - description rewritten
-- `svc/disk.lvm.pvs`
-  - description rewritten
-- `svc/disk.md.devs`
-  - description rewritten
-- `svc/disk.raw.devs`
-  - description rewritten
-- `svc/disk.vg.pvs`
-  - description rewritten
-- `svc/fs.9pfs.dev`
-  - description rewritten
-- `svc/fs.9pfs.install`
-  - description rewritten
-- `svc/fs.9pfs.perm`
-  - description rewritten
-- `svc/fs.afs.dev`
-  - description rewritten
-- `svc/fs.afs.install`
-  - description rewritten
-- `svc/fs.afs.perm`
-  - description rewritten
-- `svc/fs.bfs.dev`
-  - description rewritten
-- `svc/fs.bfs.install`
-  - description rewritten
-- `svc/fs.bfs.perm`
-  - description rewritten
-- `svc/fs.bind.dev`
-  - description rewritten
-- `svc/fs.bind.install`
-  - description rewritten
-- `svc/fs.bind.perm`
-  - description rewritten
-- `svc/fs.btrfs.dev`
-  - description rewritten
-- `svc/fs.btrfs.install`
-  - description rewritten
-- `svc/fs.btrfs.perm`
-  - description rewritten
-- `svc/fs.cephfs.dev`
-  - description rewritten
-- `svc/fs.cephfs.install`
-  - description rewritten
-- `svc/fs.cephfs.perm`
-  - description rewritten
-- `svc/fs.cifs.dev`
-  - description rewritten
-- `svc/fs.cifs.install`
-  - description rewritten
-- `svc/fs.cifs.perm`
-  - description rewritten
-- `svc/fs.directory.install`
-  - description rewritten
-- `svc/fs.directory.path`
-  - description rewritten
-- `svc/fs.directory.perm`
-  - description rewritten
-- `svc/fs.ext2.dev`
-  - description rewritten
-- `svc/fs.ext2.install`
-  - description rewritten
-- `svc/fs.ext2.perm`
-  - description rewritten
-- `svc/fs.ext3.dev`
-  - description rewritten
-- `svc/fs.ext3.install`
-  - description rewritten
-- `svc/fs.ext3.perm`
-  - description rewritten
-- `svc/fs.ext4.dev`
-  - description rewritten
-- `svc/fs.ext4.install`
-  - description rewritten
-- `svc/fs.ext4.perm`
-  - description rewritten
-- `svc/fs.f2fs.dev`
-  - description rewritten
-- `svc/fs.f2fs.install`
-  - description rewritten
-- `svc/fs.f2fs.perm`
-  - description rewritten
-- `svc/fs.gfs.dev`
-  - description rewritten
-- `svc/fs.gfs.install`
-  - description rewritten
-- `svc/fs.gfs.perm`
-  - description rewritten
-- `svc/fs.gfs2.dev`
-  - description rewritten
-- `svc/fs.gfs2.install`
-  - description rewritten
-- `svc/fs.gfs2.perm`
-  - description rewritten
-- `svc/fs.glusterfs.dev`
-  - description rewritten
-- `svc/fs.glusterfs.install`
-  - description rewritten
-- `svc/fs.glusterfs.perm`
-  - description rewritten
-- `svc/fs.gpfs.dev`
-  - description rewritten
-- `svc/fs.gpfs.install`
-  - description rewritten
-- `svc/fs.gpfs.perm`
-  - description rewritten
-- `svc/fs.hfs.dev`
-  - description rewritten
-- `svc/fs.hfs.install`
-  - description rewritten
-- `svc/fs.hfs.perm`
-  - description rewritten
-- `svc/fs.hfsplus.dev`
-  - description rewritten
-- `svc/fs.hfsplus.install`
-  - description rewritten
-- `svc/fs.hfsplus.perm`
-  - description rewritten
-- `svc/fs.hpfs.dev`
-  - description rewritten
-- `svc/fs.hpfs.install`
-  - description rewritten
-- `svc/fs.hpfs.perm`
-  - description rewritten
-- `svc/fs.jffs.dev`
-  - description rewritten
-- `svc/fs.jffs.install`
-  - description rewritten
-- `svc/fs.jffs.perm`
-  - description rewritten
-- `svc/fs.jffs2.dev`
-  - description rewritten
-- `svc/fs.jffs2.install`
-  - description rewritten
-- `svc/fs.jffs2.perm`
-  - description rewritten
-- `svc/fs.jfs.dev`
-  - description rewritten
-- `svc/fs.jfs.install`
-  - description rewritten
-- `svc/fs.jfs.perm`
-  - description rewritten
-- `svc/fs.jfs2.dev`
-  - description rewritten
-- `svc/fs.jfs2.install`
-  - description rewritten
-- `svc/fs.jfs2.perm`
-  - description rewritten
-- `svc/fs.lofs.dev`
-  - description rewritten
-- `svc/fs.lofs.install`
-  - description rewritten
-- `svc/fs.lofs.perm`
-  - description rewritten
-- `svc/fs.logfs.dev`
-  - description rewritten
-- `svc/fs.logfs.install`
-  - description rewritten
-- `svc/fs.logfs.perm`
-  - description rewritten
-- `svc/fs.minix.dev`
-  - description rewritten
-- `svc/fs.minix.install`
-  - description rewritten
-- `svc/fs.minix.perm`
-  - description rewritten
-- `svc/fs.msdos.dev`
-  - description rewritten
-- `svc/fs.msdos.install`
-  - description rewritten
-- `svc/fs.msdos.perm`
-  - description rewritten
-- `svc/fs.ncpfs.dev`
-  - description rewritten
-- `svc/fs.ncpfs.install`
-  - description rewritten
-- `svc/fs.ncpfs.perm`
-  - description rewritten
-- `svc/fs.nfs.dev`
-  - description rewritten
-- `svc/fs.nfs.install`
-  - description rewritten
-- `svc/fs.nfs.perm`
-  - description rewritten
-- `svc/fs.nfs4.dev`
-  - description rewritten
-- `svc/fs.nfs4.install`
-  - description rewritten
-- `svc/fs.nfs4.perm`
-  - description rewritten
-- `svc/fs.nilfs.dev`
-  - description rewritten
-- `svc/fs.nilfs.install`
-  - description rewritten
-- `svc/fs.nilfs.perm`
-  - description rewritten
-- `svc/fs.none.dev`
-  - description rewritten
-- `svc/fs.none.install`
-  - description rewritten
-- `svc/fs.none.perm`
-  - description rewritten
-- `svc/fs.ntfs.dev`
-  - description rewritten
-- `svc/fs.ntfs.install`
-  - description rewritten
-- `svc/fs.ntfs.perm`
-  - description rewritten
-- `svc/fs.ocfs.dev`
-  - description rewritten
-- `svc/fs.ocfs.install`
-  - description rewritten
-- `svc/fs.ocfs.perm`
-  - description rewritten
-- `svc/fs.ocfs2.dev`
-  - description rewritten
-- `svc/fs.ocfs2.install`
-  - description rewritten
-- `svc/fs.ocfs2.perm`
-  - description rewritten
-- `svc/fs.qnx4.dev`
-  - description rewritten
-- `svc/fs.qnx4.install`
-  - description rewritten
-- `svc/fs.qnx4.perm`
-  - description rewritten
-- `svc/fs.reiserfs.dev`
-  - description rewritten
-- `svc/fs.reiserfs.install`
-  - description rewritten
-- `svc/fs.reiserfs.perm`
-  - description rewritten
-- `svc/fs.reiserfs4.dev`
-  - description rewritten
-- `svc/fs.reiserfs4.install`
-  - description rewritten
-- `svc/fs.reiserfs4.perm`
-  - description rewritten
-- `svc/fs.rpc_pipefs.dev`
-  - description rewritten
-- `svc/fs.rpc_pipefs.install`
-  - description rewritten
-- `svc/fs.rpc_pipefs.perm`
-  - description rewritten
-- `svc/fs.sgcp_nfs.dev`
-  - description rewritten
-- `svc/fs.sgcp_nfs.install`
-  - description rewritten
-- `svc/fs.sgcp_nfs.perm`
-  - description rewritten
-- `svc/fs.smbfs.dev`
-  - description rewritten
-- `svc/fs.smbfs.install`
-  - description rewritten
-- `svc/fs.smbfs.perm`
-  - description rewritten
-- `svc/fs.tmpfs.dev`
-  - description rewritten
-- `svc/fs.tmpfs.install`
-  - description rewritten
-- `svc/fs.tmpfs.perm`
-  - description rewritten
-- `svc/fs.tux3.dev`
-  - description rewritten
-- `svc/fs.tux3.install`
-  - description rewritten
-- `svc/fs.tux3.perm`
-  - description rewritten
-- `svc/fs.ufs.dev`
-  - description rewritten
-- `svc/fs.ufs.install`
-  - description rewritten
-- `svc/fs.ufs.perm`
-  - description rewritten
-- `svc/fs.ufs2.dev`
-  - description rewritten
-- `svc/fs.ufs2.install`
-  - description rewritten
-- `svc/fs.ufs2.perm`
-  - description rewritten
-- `svc/fs.umsdos.dev`
-  - description rewritten
-- `svc/fs.umsdos.install`
-  - description rewritten
-- `svc/fs.umsdos.perm`
-  - description rewritten
-- `svc/fs.vfat.dev`
-  - description rewritten
-- `svc/fs.vfat.install`
-  - description rewritten
-- `svc/fs.vfat.perm`
-  - description rewritten
-- `svc/fs.vxfs.dev`
-  - description rewritten
-- `svc/fs.vxfs.install`
-  - description rewritten
-- `svc/fs.vxfs.perm`
-  - description rewritten
-- `svc/fs.xfs.dev`
-  - description rewritten
-- `svc/fs.xfs.install`
-  - description rewritten
-- `svc/fs.xfs.perm`
-  - description rewritten
-- `svc/fs.xia.dev`
-  - description rewritten
-- `svc/fs.xia.install`
-  - description rewritten
-- `svc/fs.xia.perm`
-  - description rewritten
-- `svc/fs.zfs.dev`
-  - description rewritten
-- `svc/fs.zfs.install`
-  - description rewritten
-- `svc/fs.zfs.perm`
-  - description rewritten
-- `svc/ip.docker.gateway`
-  - description rewritten
-- `svc/ip.docker.network`
-  - description rewritten
-- `svc/ip.host.dev`
-  - required: true -> unset
-  - description rewritten
-- `svc/ip.host.name`
-  - description rewritten
-- `svc/ip.host.network`
-  - provisioning: true -> unset
-  - description rewritten
-- `svc/ip.netns.gateway`
-  - description rewritten
-- `svc/ip.netns.network`
-  - description rewritten
-- `svc/share.nfs.opts`
-  - description rewritten
-- `svc/share.nfs.path`
-  - description rewritten
-- `svc/sync.rsync.snap`
-  - description rewritten
-- `svc/volume..install`
-  - description rewritten
-- `svc/volume..perm`
-  - description rewritten
-- `usr/DEFAULT.env`
-  - description rewritten
-- `vol/DEFAULT.env`
-  - description rewritten
-- `vol/disk.crypt.dev`
-  - description rewritten
-- `vol/disk.drbd.network`
-  - description rewritten
-- `vol/disk.lvm.pvs`
-  - description rewritten
-- `vol/disk.md.devs`
-  - description rewritten
-- `vol/disk.raw.devs`
-  - description rewritten
-- `vol/disk.vg.pvs`
-  - description rewritten
-- `vol/fs.9pfs.dev`
-  - description rewritten
-- `vol/fs.9pfs.install`
-  - description rewritten
-- `vol/fs.9pfs.perm`
-  - description rewritten
-- `vol/fs.afs.dev`
-  - description rewritten
-- `vol/fs.afs.install`
-  - description rewritten
-- `vol/fs.afs.perm`
-  - description rewritten
-- `vol/fs.bfs.dev`
-  - description rewritten
-- `vol/fs.bfs.install`
-  - description rewritten
-- `vol/fs.bfs.perm`
-  - description rewritten
-- `vol/fs.bind.dev`
-  - description rewritten
-- `vol/fs.bind.install`
-  - description rewritten
-- `vol/fs.bind.perm`
-  - description rewritten
-- `vol/fs.btrfs.dev`
-  - description rewritten
-- `vol/fs.btrfs.install`
-  - description rewritten
-- `vol/fs.btrfs.perm`
-  - description rewritten
-- `vol/fs.cephfs.dev`
-  - description rewritten
-- `vol/fs.cephfs.install`
-  - description rewritten
-- `vol/fs.cephfs.perm`
-  - description rewritten
-- `vol/fs.cifs.dev`
-  - description rewritten
-- `vol/fs.cifs.install`
-  - description rewritten
-- `vol/fs.cifs.perm`
-  - description rewritten
-- `vol/fs.directory.install`
-  - description rewritten
-- `vol/fs.directory.path`
-  - description rewritten
-- `vol/fs.directory.perm`
-  - description rewritten
-- `vol/fs.ext2.dev`
-  - description rewritten
-- `vol/fs.ext2.install`
-  - description rewritten
-- `vol/fs.ext2.perm`
-  - description rewritten
-- `vol/fs.ext3.dev`
-  - description rewritten
-- `vol/fs.ext3.install`
-  - description rewritten
-- `vol/fs.ext3.perm`
-  - description rewritten
-- `vol/fs.ext4.dev`
-  - description rewritten
-- `vol/fs.ext4.install`
-  - description rewritten
-- `vol/fs.ext4.perm`
-  - description rewritten
-- `vol/fs.f2fs.dev`
-  - description rewritten
-- `vol/fs.f2fs.install`
-  - description rewritten
-- `vol/fs.f2fs.perm`
-  - description rewritten
-- `vol/fs.gfs.dev`
-  - description rewritten
-- `vol/fs.gfs.install`
-  - description rewritten
-- `vol/fs.gfs.perm`
-  - description rewritten
-- `vol/fs.gfs2.dev`
-  - description rewritten
-- `vol/fs.gfs2.install`
-  - description rewritten
-- `vol/fs.gfs2.perm`
-  - description rewritten
-- `vol/fs.glusterfs.dev`
-  - description rewritten
-- `vol/fs.glusterfs.install`
-  - description rewritten
-- `vol/fs.glusterfs.perm`
-  - description rewritten
-- `vol/fs.gpfs.dev`
-  - description rewritten
-- `vol/fs.gpfs.install`
-  - description rewritten
-- `vol/fs.gpfs.perm`
-  - description rewritten
-- `vol/fs.hfs.dev`
-  - description rewritten
-- `vol/fs.hfs.install`
-  - description rewritten
-- `vol/fs.hfs.perm`
-  - description rewritten
-- `vol/fs.hfsplus.dev`
-  - description rewritten
-- `vol/fs.hfsplus.install`
-  - description rewritten
-- `vol/fs.hfsplus.perm`
-  - description rewritten
-- `vol/fs.hpfs.dev`
-  - description rewritten
-- `vol/fs.hpfs.install`
-  - description rewritten
-- `vol/fs.hpfs.perm`
-  - description rewritten
-- `vol/fs.jffs.dev`
-  - description rewritten
-- `vol/fs.jffs.install`
-  - description rewritten
-- `vol/fs.jffs.perm`
-  - description rewritten
-- `vol/fs.jffs2.dev`
-  - description rewritten
-- `vol/fs.jffs2.install`
-  - description rewritten
-- `vol/fs.jffs2.perm`
-  - description rewritten
-- `vol/fs.jfs.dev`
-  - description rewritten
-- `vol/fs.jfs.install`
-  - description rewritten
-- `vol/fs.jfs.perm`
-  - description rewritten
-- `vol/fs.jfs2.dev`
-  - description rewritten
-- `vol/fs.jfs2.install`
-  - description rewritten
-- `vol/fs.jfs2.perm`
-  - description rewritten
-- `vol/fs.lofs.dev`
-  - description rewritten
-- `vol/fs.lofs.install`
-  - description rewritten
-- `vol/fs.lofs.perm`
-  - description rewritten
-- `vol/fs.logfs.dev`
-  - description rewritten
-- `vol/fs.logfs.install`
-  - description rewritten
-- `vol/fs.logfs.perm`
-  - description rewritten
-- `vol/fs.minix.dev`
-  - description rewritten
-- `vol/fs.minix.install`
-  - description rewritten
-- `vol/fs.minix.perm`
-  - description rewritten
-- `vol/fs.msdos.dev`
-  - description rewritten
-- `vol/fs.msdos.install`
-  - description rewritten
-- `vol/fs.msdos.perm`
-  - description rewritten
-- `vol/fs.ncpfs.dev`
-  - description rewritten
-- `vol/fs.ncpfs.install`
-  - description rewritten
-- `vol/fs.ncpfs.perm`
-  - description rewritten
-- `vol/fs.nfs.dev`
-  - description rewritten
-- `vol/fs.nfs.install`
-  - description rewritten
-- `vol/fs.nfs.perm`
-  - description rewritten
-- `vol/fs.nfs4.dev`
-  - description rewritten
-- `vol/fs.nfs4.install`
-  - description rewritten
-- `vol/fs.nfs4.perm`
-  - description rewritten
-- `vol/fs.nilfs.dev`
-  - description rewritten
-- `vol/fs.nilfs.install`
-  - description rewritten
-- `vol/fs.nilfs.perm`
-  - description rewritten
-- `vol/fs.none.dev`
-  - description rewritten
-- `vol/fs.none.install`
-  - description rewritten
-- `vol/fs.none.perm`
-  - description rewritten
-- `vol/fs.ntfs.dev`
-  - description rewritten
-- `vol/fs.ntfs.install`
-  - description rewritten
-- `vol/fs.ntfs.perm`
-  - description rewritten
-- `vol/fs.ocfs.dev`
-  - description rewritten
-- `vol/fs.ocfs.install`
-  - description rewritten
-- `vol/fs.ocfs.perm`
-  - description rewritten
-- `vol/fs.ocfs2.dev`
-  - description rewritten
-- `vol/fs.ocfs2.install`
-  - description rewritten
-- `vol/fs.ocfs2.perm`
-  - description rewritten
-- `vol/fs.qnx4.dev`
-  - description rewritten
-- `vol/fs.qnx4.install`
-  - description rewritten
-- `vol/fs.qnx4.perm`
-  - description rewritten
-- `vol/fs.reiserfs.dev`
-  - description rewritten
-- `vol/fs.reiserfs.install`
-  - description rewritten
-- `vol/fs.reiserfs.perm`
-  - description rewritten
-- `vol/fs.reiserfs4.dev`
-  - description rewritten
-- `vol/fs.reiserfs4.install`
-  - description rewritten
-- `vol/fs.reiserfs4.perm`
-  - description rewritten
-- `vol/fs.rpc_pipefs.dev`
-  - description rewritten
-- `vol/fs.rpc_pipefs.install`
-  - description rewritten
-- `vol/fs.rpc_pipefs.perm`
-  - description rewritten
-- `vol/fs.sgcp_nfs.dev`
-  - description rewritten
-- `vol/fs.sgcp_nfs.install`
-  - description rewritten
-- `vol/fs.sgcp_nfs.perm`
-  - description rewritten
-- `vol/fs.smbfs.dev`
-  - description rewritten
-- `vol/fs.smbfs.install`
-  - description rewritten
-- `vol/fs.smbfs.perm`
-  - description rewritten
-- `vol/fs.tmpfs.dev`
-  - description rewritten
-- `vol/fs.tmpfs.install`
-  - description rewritten
-- `vol/fs.tmpfs.perm`
-  - description rewritten
-- `vol/fs.tux3.dev`
-  - description rewritten
-- `vol/fs.tux3.install`
-  - description rewritten
-- `vol/fs.tux3.perm`
-  - description rewritten
-- `vol/fs.ufs.dev`
-  - description rewritten
-- `vol/fs.ufs.install`
-  - description rewritten
-- `vol/fs.ufs.perm`
-  - description rewritten
-- `vol/fs.ufs2.dev`
-  - description rewritten
-- `vol/fs.ufs2.install`
-  - description rewritten
-- `vol/fs.ufs2.perm`
-  - description rewritten
-- `vol/fs.umsdos.dev`
-  - description rewritten
-- `vol/fs.umsdos.install`
-  - description rewritten
-- `vol/fs.umsdos.perm`
-  - description rewritten
-- `vol/fs.vfat.dev`
-  - description rewritten
-- `vol/fs.vfat.install`
-  - description rewritten
-- `vol/fs.vfat.perm`
-  - description rewritten
-- `vol/fs.vxfs.dev`
-  - description rewritten
-- `vol/fs.vxfs.install`
-  - description rewritten
-- `vol/fs.vxfs.perm`
-  - description rewritten
-- `vol/fs.xfs.dev`
-  - description rewritten
-- `vol/fs.xfs.install`
-  - description rewritten
-- `vol/fs.xfs.perm`
-  - description rewritten
-- `vol/fs.xia.dev`
-  - description rewritten
-- `vol/fs.xia.install`
-  - description rewritten
-- `vol/fs.xia.perm`
-  - description rewritten
-- `vol/fs.zfs.dev`
-  - description rewritten
-- `vol/fs.zfs.install`
-  - description rewritten
-- `vol/fs.zfs.perm`
-  - description rewritten
-- `vol/share.nfs.opts`
-  - description rewritten
-- `vol/share.nfs.path`
-  - description rewritten
-- `vol/sync.rsync.snap`
-  - description rewritten
-- `vol/volume..install`
-  - description rewritten
-- `vol/volume..perm`
   - description rewritten
